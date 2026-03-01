@@ -1,0 +1,52 @@
+{
+  "plugins": {
+    "marketplaces": [
+      {
+        "name": "coreyhaines31/marketingskills",
+        "url": "https://github.com/coreyhaines31/marketingskills",
+        "manifestPath": ".claude-plugin/marketplace.json"
+      }
+    ],
+    "installed": [
+      {
+        "name": "marketing-skills",
+        "marketplace": "coreyhaines31/marketingskills",
+        "version": "1.0.0",
+        "skills": [
+          "ab-test-setup",
+          "ad-creative",
+          "ai-seo",
+          "analytics-tracking",
+          "churn-prevention",
+          "cold-email",
+          "competitor-alternatives",
+          "content-strategy",
+          "copy-editing",
+          "copywriting",
+          "email-sequence",
+          "form-cro",
+          "free-tool-strategy",
+          "launch-strategy",
+          "marketing-ideas",
+          "marketing-psychology",
+          "onboarding-cro",
+          "page-cro",
+          "paid-ads",
+          "paywall-upgrade-cro",
+          "popup-cro",
+          "pricing-strategy",
+          "product-marketing-context",
+          "programmatic-seo",
+          "referral-program",
+          "revops",
+          "sales-enablement",
+          "schema-markup",
+          "seo-audit",
+          "signup-flow-cro",
+          "site-architecture",
+          "social-content"
+        ]
+      }
+    ]
+  }
+}
